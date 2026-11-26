@@ -1,0 +1,30 @@
+{
+	"name": "@nanoverflow/spia",
+	"version": "1.0.0",
+	"description": "Brain & Hands model routing for the pi coding agent: the strong model stays in the driver's seat, mechanical work goes to cheap-model subagents",
+	"type": "module",
+	"license": "MIT",
+	"keywords": [
+		"pi",
+		"pi-package",
+		"model-routing",
+		"subagent",
+		"virtual-model"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+ssh://git@github.com/nanoverflow/spia.git"
+	},
+	"files": [
+		"spia.ts",
+		"README.md",
+		"LICENSE"
+	],
+	"peerDependencies": {
+		"@earendil-works/pi-ai": "*",
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"pi": {
+		"extensions": ["./spia.ts"]
+	}
+}
